@@ -1,2 +1,2 @@
 # spec-kit
-Github spec kit test repo
+Github spec kit test repo.
